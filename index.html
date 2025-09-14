@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect 4</title>
+
+    <link rel="stylesheet" href="connect4.css">
+</head>
+<body>
+    <h1>Connect 4</h1>
+    <h2 id="winner"></h2>
+    <div id="board"></div>
+    <button  id="reset">Reset Game</button>
+
+  <select style="background-color:#333333;color:#00ff00;border-radius:7px;border:green solid 2px;height: 30px; width: 130px;" id="gameMode">
+  <option value="pvp">Player vs Player</option>
+  <option value="ai">Player vs AI</option>
+</select>
+
+<select id="aiLevel" style="display:none;background-color:#333333;color:#00ff00;border-radius:7px;border:green solid 2px;height: 30px; width: 130px;">
+  <option value="100">100 Elo</option>
+  <option value="200">200 Elo</option>
+  <option value="300">300 Elo</option>
+  <option value="400">400 Elo</option>
+  <option value="500">500 Elo</option>
+  <option value="600">600 Elo</option>
+  <option value="700">700 Elo</option>
+  <option value="800">800 Elo</option>
+  <option value="900">900 Elo</option>
+  <option value="1000">1000 Elo</option>
+  <!-- Keep going up to 3000 Elo -->
+  <option value="3000">3000 Elo</option>
+</select>
+
+ 
+
+    <script src="connect4.js"></script>
+</body>
+</html>
